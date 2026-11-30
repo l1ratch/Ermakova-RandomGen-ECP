@@ -1,0 +1,19 @@
+# Сборка
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Сторонние бинарники (Core Temp кладётся пользователем отдельно)
+tools/
+
+# Временные файлы
+*.tmp
+*.log
+.DS_Store
