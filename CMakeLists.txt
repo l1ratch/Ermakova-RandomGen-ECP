@@ -38,7 +38,7 @@ target_link_libraries(gost94_thermal_trng_gui PRIVATE pdh powrprof wbemuuid)
 add_executable(gost94_sender_receiver WIN32 src/sender_receiver.cpp ${CORE_SOURCES})
 target_include_directories(gost94_sender_receiver PRIVATE include)
 target_compile_definitions(gost94_sender_receiver PRIVATE UNICODE _UNICODE)
-target_link_libraries(gost94_sender_receiver PRIVATE pdh powrprof wbemuuid)
+target_link_libraries(gost94_sender_receiver PRIVATE pdh powrprof wbemuuid comctl32)
 
 if(MSVC)
     # /utf-8 - корректные русские строки. Права администратора не требуем:
